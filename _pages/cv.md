@@ -208,34 +208,39 @@ Full publication list:
 Time periods reflect that of the service. For Journals, the number of paper reviews are specified; Program Committee service omits the number of papers reviewed.
 
 ## Reviews & Program Committees
+* Spring 2027
+  * **Program Committee** - 36th ACM SIGSOFT International Symposium on Software Testing and Analysis [(ISSTA'27)](https://conf.researchr.org/track/issta-2027/issta-2027-research-papers)
+  * **Program Committee** - 34th IEEE International Conference on Software Analysis, Evolution and Reengineering Doctoral Symposium Track [(SANER-Doctoral'27)](https://conf.researchr.org/track/saner-2027/saner-2027-doctoral-symposium-track)
+  * **Reviewer** - 1x ACM Transactions on Software Engineering and Methodology (TOSEM)
 * Fall 2026
   * **Program Committee** - 2027 ACM International Conference on the Foundations of Software Engineering [(FSE'27)](https://conf.researchr.org/committee/fse-2027/fse-2027-papers-program-committee)
-  * **Reviewer** - 5x ACM Transactions on Software Engineering and Methodology (TOSEM)
+  * **Reviewer** - 6x ACM Transactions on Software Engineering and Methodology (TOSEM)
   * **Reviewer** - 3x IEEE Transactions on Software Engineering (TSE)
   * **Reviewer** - 1x IEEE International Conference on Robotics and Automation (ICRA'27)
 * Spring 2026
   * **Program Committee** - ICSME 2026 ICSME Replication and Negative Results Track [(ICSEME'26 - RENE)](https://conf.researchr.org/committee/icsme-2026/icsme-2026-replication-and-negative-results-program-committee)
-  * **Reviewer** - Empirical Software Engineering
-  * **Reviewer** - Future Transportation
+  * **Reviewer** - 1x Empirical Software Engineering
+  * **Reviewer** - 1x Future Transportation
   * **Reviewer** - 2x IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'26)
   * **Reviewer** - 6x ACM Transactions on Software Engineering and Methodology (TOSEM)
   * **Reviewer** - 4x IEEE Transactions on Software Engineering (TSE)
 * Fall 2025 
   * **Program Committee** - 3rd IEEE International Workshop on Reliable and Secure AI for Software Engineering (ReSAISE'25) 
   * **Reviewer** - 2x IEEE International Conference on Robotics and Automation (ICRA'26)
-  * **Reviewer** - The Journal of Systems & Software (JSS)
+  * **Reviewer** - 1x The Journal of Systems & Software (JSS)
   * **Reviewer** - 3x ACM Transactions on Software Engineering and Methodology (TOSEM)
 * Spring 2025
   * **Program Committee** - ICSE'25 Software Engineering for Autonomous Driving Systems Workshop (SE4ADS'25)
+  * **Reviewer** - 1x IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'25)
 * Fall 2024
   * **Reviewer** - International Conference on Software Engineering Research Track Shadow Program Committee (ICSE-Shadow'25)
-  * **Reviewer** - IEEE Transactions on Software Engineering (TSE)
+  * **Reviewer** - 1x IEEE Transactions on Software Engineering (TSE)
 * Spring 2024
-  * **Reviewer** - IEEE Transactions on Software Engineering (TSE)
-  * **Reviewer** - IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'24)
-  * **Reviewer** - International Journal of Robotics Research (IJRR)
+  * **Reviewer** - 1x IEEE Transactions on Software Engineering (TSE)
+  * **Reviewer** - 1x IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'24)
+  * **Reviewer** - 1x International Journal of Robotics Research (IJRR)
 * Fall 2021
-  * **Reviewer** - IEEE International Conference on Robotics and Automation (ICRA'22)
+  * **Reviewer** - 1x IEEE International Conference on Robotics and Automation (ICRA'22)
 
 # *FIRST* Robotics
 

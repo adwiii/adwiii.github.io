@@ -3,7 +3,7 @@
   count: 80
 - program: All
   role: Head Referee
-  count: 69
+  count: 70
 - program: All
   role: Field Assembly
   count: 8
@@ -41,10 +41,10 @@
   role: Referee
   count: 33
 - program: FRC
-  role: Field Assembly
-  count: 8
-- program: FRC
   role: Head Referee
+  count: 9
+- program: FRC
+  role: Field Assembly
   count: 8
 - program: FRC
   role: Field Disassembly
